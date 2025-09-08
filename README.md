@@ -1,6 +1,7 @@
 # Frontend Task
 
-A React project bootstrapped with Vite.
+A simple React app to manage users and courses.
+Features include listing users, searching/filtering, viewing user details, adding new users(pending)
 
 ## Setup
 
